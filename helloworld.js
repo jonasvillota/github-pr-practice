@@ -6,4 +6,4 @@ function greetUser(name) {
   return "Welcome, " + name + "!";
 }
 
-console.log(greetUser("Alex"));
+console.log(greetUser("Jonas"));
